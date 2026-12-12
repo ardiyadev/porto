@@ -7,6 +7,9 @@ use Illuminate\Support\Facades\Mail;
 Route::get('/home', function () {
     return view('layouts/home');
 })->name('home');
+Route::get('/portofolio', function () {
+    return view('layouts/portofolio');
+})->name('portofolio');
 Route::get('/', function () {
     return view('layouts/loading');
 })->name('loading');

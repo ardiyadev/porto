@@ -83,7 +83,7 @@ html {
     height: 2px;
     background-color: rgb(235, 231, 231);
     left: 50%;
-    bottom: 0;
+    bottom: 0;  
     transition: 0.3s ease;
     transform: translateX(-50%);
 }
@@ -506,8 +506,8 @@ body {
     margin-left: 40px;
     border-radius: 20px;
     transition:
-        opacity 0.5s ease,
-        transform 0.5s ease;
+    opacity 0.5s ease,
+    transform 0.5s ease;
     background-color: rgb(255, 255, 255);
     filter: drop-shadow(0 0 10px rgb(129, 0, 249));
 }

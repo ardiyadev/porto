@@ -22,26 +22,26 @@
     <link rel="icon" href="{{ asset('images/logo.png') }}">
 </head>
 <body>
-    <section class="hero">
+    <header class="hero">
         <h1 class="judul1">Ardiya</h1>
         <button class="hamburger" id="hamburger" aria-label="Buka menu">
         <span></span>
         <span></span>
         <span></span>
         </button>
-            <div class="nav-bar" id="navBar">
+            <nav class="nav-bar" id="navBar">
                 <a href="#">Home</a>
                 <a href="#about-me">About</a>
                 <a href="#portofolio">Portofolio</a>
                 <a href="#service">Service</a>
                 <a href="#achievement">Achievement</a>
                 <a href="#contact">Contact</a>
-            </div>
+            </nav>
                   <button class="theme-toggle" id="themeToggle" aria-label="Ganti Tema">
                     <i class="fa-solid fa-moon" id="themeIcon"></i>
                 </button>
-    </section>
-            <section class="container">
+    </header>
+            <main class="container">
                 <div class="kiri">
                     <strong class="dev">I'M A BEGINNER PROGRAMMER</strong>
                         <div class="judul-group">
@@ -92,7 +92,7 @@
                             </div>
                         </div>
                     </div>
-            </section>
+            </main>
                 <section class="container-aboutme" id="about-me">
                     <div class="aboutme">
                     
@@ -134,6 +134,17 @@
                             </span>
                     </div>
                     <div class="pemisah">
+                        <div class="siganteng">
+
+                            <img src="{{ asset('images/siganteng.png') }}" alt="" class="foto">
+                            <div class="teks">
+                                <h2>SiGanteng - UNIVERSITAS BHAMADA SLAWI</h2>
+                                <p>
+                                A system designed to facilitate academic processes at universities, 
+                                featuring course registration (KRS), online examinations, and academic transcripts (KHS).
+                                </p>
+                            </div>
+                        </div>
                         <div class="siganteng">
 
                             <img src="{{ asset('images/siganteng.png') }}" alt="" class="foto">
@@ -266,12 +277,12 @@
                     loading="lazy" 
                     referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </section>
-            <section class="container-footer">
+            <footer class="container-footer">
                 <div class="copyright">
                     <span>&copy; 2026 Ardiya. All Rights Reserved.</span>
                 </div>
 
-            </section>
+            </footer>
     <script>
         const aboutData = [
             {
